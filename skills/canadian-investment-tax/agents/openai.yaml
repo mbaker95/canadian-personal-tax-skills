@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Investment Tax"
+  short_description: "Canadian Investment Tax for a private taxpayer workspace"
+  default_prompt: "Use $canadian-investment-tax. Reconcile my investments and identify items needing review."

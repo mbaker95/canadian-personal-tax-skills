@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Tax Software Entry"
+  short_description: "Canadian Tax Software Entry for a private taxpayer workspace"
+  default_prompt: "Use $canadian-tax-software-entry. Put my prepared figures into tax software and leave the return ready to review."

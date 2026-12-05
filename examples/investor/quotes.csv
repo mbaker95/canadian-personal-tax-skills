@@ -1,0 +1,2 @@
+asset,date,rate,direction,source,apply_on,fallback_reason
+USDC,2025-04-01,1.35,CAD_per_unit,Synthetic published CAD/unit quote for the demo,,

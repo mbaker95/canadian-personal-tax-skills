@@ -1,0 +1,26 @@
+{
+  "archive": {
+    "en": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years.html",
+    "fr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/trousses-impot-toutes-annees-imposition.html"
+  },
+  "filing": {
+    "en": "https://www.canada.ca/en/services/taxes/income-tax/personal-income-tax/how-file/tax-software/find-software.html",
+    "fr": "https://www.canada.ca/fr/services/impots/impot-sur-le-revenu/impot-sur-le-revenu-des-particuliers/comment-produire/logiciel-impot/trouver-logiciel.html"
+  },
+  "benefits": {
+    "en": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-family-benefits-calculator.html",
+    "fr": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/calculateur-prestations-enfants-familles.html"
+  },
+  "cgeb": {
+    "en": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payment-amounts.html",
+    "fr": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-epicerie-besoins-essentiels/combien-recevoir/montants-versements.html"
+  },
+  "northern": {
+    "en": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2222.html",
+    "fr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/t2222.html"
+  },
+  "exchange": {
+    "en": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+    "fr": "https://www.banqueducanada.ca/taux/taux-de-change/taux-de-change-quotidiens/"
+  }
+}

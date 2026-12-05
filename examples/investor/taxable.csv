@@ -1,0 +1,5 @@
+ref,time,asset,kind,units,amount,currency,fee,fee_currency,treatment,link
+purchase-a,2025-02-03T10:00:00-07:00,EXAMPLE-A,buy,10,100,CAD,2,CAD,capital,
+purchase-b,2025-03-10T10:00:00-06:00,EXAMPLE-A,buy,5,80,CAD,1,CAD,capital,
+sale-a,2025-06-09T11:15:00-06:00,EXAMPLE-A,sell,6,96,CAD,2,CAD,capital,
+sale-b,2025-12-19T09:40:00-07:00,EXAMPLE-A,sell,5,35,CAD,1,CAD,capital,

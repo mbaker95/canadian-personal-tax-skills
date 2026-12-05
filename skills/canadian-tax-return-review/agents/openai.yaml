@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Tax Return Review"
+  short_description: "Canadian Tax Return Review for a private taxpayer workspace"
+  default_prompt: "Use $canadian-tax-return-review. Check my return and explain what remains before filing."

@@ -1,0 +1,3 @@
+txid,refid,time,type,asset,amount,fee
+demo-fiat,demo-trade,2025-09-02 14:00:00,trade,ZCAD,-200.00,0
+demo-coin,demo-trade,2025-09-02 14:00:00,trade,DEMO,20,0

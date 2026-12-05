@@ -1,0 +1,5 @@
+[
+  {"tid":101,"time":1743501600000,"coin":"EXAMPLE","dir":"Open Long","sz":"2","fee":"0.10","feeToken":"USDC","closedPnl":"0"},
+  {"tid":102,"time":1743501900000,"coin":"EXAMPLE","dir":"Close Long","sz":"1","fee":"0.10","feeToken":"USDC","closedPnl":"4.00"},
+  {"time":1743502200000,"delta":{"type":"funding","coin":"EXAMPLE","usdc":"-0.15"}}
+]

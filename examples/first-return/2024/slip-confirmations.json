@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "evidence_id": "E-c84a2dc3f364c08c2515158978fbf5b851a7957274a898b33382b1b79342f543",
+      "locator": "page:1",
+      "action": "confirm",
+      "slips": [
+        {
+          "year": 2024,
+          "slip_key": "rain-gauge-payroll",
+          "revision": 0,
+          "document_status": "original",
+          "type": "T4",
+          "issuer": "Imaginary Rain Gauge Cooperative",
+          "currency": "CAD",
+          "boxes": {
+            "10": "BC",
+            "14": "20000.00",
+            "16": "981.75",
+            "18": "332.00",
+            "22": "1500.00",
+            "24": "20000.00",
+            "26": "20000.00"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian T1 Preparation"
+  short_description: "Canadian T1 Preparation for a private taxpayer workspace"
+  default_prompt: "Use $canadian-t1-preparation. Prepare my annual return worksheets."

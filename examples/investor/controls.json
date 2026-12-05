@@ -1,0 +1,9 @@
+{
+  "owned_accounts": ["taxable-demo", "registered-demo"],
+  "coverage_start": "2025-01-01",
+  "coverage_end": "2026-02-01",
+  "opening_positions_verified": true,
+  "trade_history_verified": true,
+  "affiliates_and_rights_checked": true,
+  "evidence": ["Fictional all-account statement and intake for this example"]
+}

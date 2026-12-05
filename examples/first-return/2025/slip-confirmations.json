@@ -1,0 +1,54 @@
+{
+  "documents": [
+    {
+      "evidence_id": "E-3e8f756935358ee118364f76ba796749b9aaf2225097e3c21bae3a1f2379a86c",
+      "locator": "page:1",
+      "action": "confirm",
+      "slips": [
+        {
+          "year": 2025,
+          "slip_key": "rain-gauge-payroll",
+          "revision": 0,
+          "document_status": "original",
+          "type": "T4",
+          "issuer": "Imaginary Rain Gauge Cooperative",
+          "currency": "CAD",
+          "boxes": {
+            "10": "BC",
+            "14": "40000.00",
+            "16": "2171.75",
+            "18": "656.00",
+            "22": "4750.00",
+            "24": "40000.00",
+            "26": "40000.00"
+          }
+        }
+      ]
+    },
+    {
+      "evidence_id": "E-a28d275b88f77ef232b31385c971abf979a178dcaf0b96070f3bfc81a1a803cc",
+      "locator": "page:1",
+      "action": "confirm",
+      "slips": [
+        {
+          "year": 2025,
+          "slip_key": "rain-gauge-payroll",
+          "revision": 1,
+          "document_status": "amended",
+          "type": "T4",
+          "issuer": "Imaginary Rain Gauge Cooperative",
+          "currency": "CAD",
+          "boxes": {
+            "10": "BC",
+            "14": "42000.00",
+            "16": "2290.75",
+            "18": "688.80",
+            "22": "5000.00",
+            "24": "42000.00",
+            "26": "42000.00"
+          }
+        }
+      ]
+    }
+  ]
+}

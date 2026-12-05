@@ -1,0 +1,3 @@
+transaction_id,transaction_date,transaction_type,symbol,quantity,net_cash_amount,currency,commission
+example-1,2025-03-17,BUY,EXAMPLE-B,5,-51.00,CAD,1.00
+example-2,2025-07-21,SELL,EXAMPLE-B,-2,27.00,CAD,1.00

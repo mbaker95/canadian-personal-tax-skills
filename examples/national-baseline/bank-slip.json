@@ -1,0 +1,11 @@
+{
+  "year": 2025,
+  "issuer": "Fictional Savings Bank",
+  "type": "T5",
+  "id": "synthetic-2025-interest",
+  "boxes": {
+    "13": "1000.00"
+  },
+  "currency": "CAD",
+  "quebec_note": "In the Quebec scenario the same Canadian-source interest is also reported in box D of the RL-3. Both slips describe the same payment."
+}

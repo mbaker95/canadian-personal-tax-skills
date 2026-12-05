@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Personal Taxes"
+  short_description: "Canadian Personal Taxes for a private taxpayer workspace"
+  default_prompt: "Use $canadian-personal-taxes. Help me with my Canadian personal taxes."

@@ -1,0 +1,22 @@
+# Verify source records
+
+Place copies of this taxpayer's documents in their private `years/YYYY/inputs/` folder. Use the declared / printed tax year. A filing-season date or filename can differ from the year on the slip. Index only the private folder the taxpayer selected. Keep personal identifiers and access credentials out of commands, slip confirmations, progress messages and the repository.
+
+Run these commands in order, replacing `CASE` with the actual initialized case directory.
+
+```text
+python -m canadian_tax records index --case CASE --year 2025
+python -m canadian_tax records extract-slips --case CASE --year 2025
+python -m canadian_tax records reconcile-slips --case CASE --year 2025
+```
+
+1. Open `evidence.csv`. The evidence ID is `E-` plus the SHA-256 of the source bytes. Exact file copies have a shared ID and a pointer to the original path. A filename date range and the earliest/latest observed transaction dates have separate columns. Coverage checks currently read ISO calendar dates or timestamps in recognized CSV columns. Check the date column, time zone, undated rows, opening balance and whether the issuer attests to completeness. Other layouts require inspection. Evidence version history preserves earlier filenames and hashes. Retain a private copy of each version of a source when obtaining replacements.
+2. Inspect `slip-proposals.json`. A proposal belongs to an evidence hash and a one-based page. Open the source in a local PDF viewer for comparison. Read the layout, recipient, year, issuer, status, account/currency and boxes from the page. For AcroForms the extractor proposes values from explicit tax-field names; custom internal field IDs, scanned pages, bilingual grids and financial products with multiple rows often require visual interpretation. Reconcile an issuer copy and a CRA copy against one another when both exist. For password-protected PDFs, let the owner provide a readable local copy.
+3. Write `slip-confirmations.json` in the year directory. It contains `{"documents": [...]}`. Each reviewed location uses its exact `evidence_id` and `locator` from the proposals (for example `page:1`). With `"action": "confirm"`, include `slips` containing **all** the distinct entries observed at that location. Use a stable, taxpayer-private nickname for each logical slip. A separate employment, account, province of employment, or transaction lot can require another distinct key even when payer and type match. Review the dated documents to establish revision order. An updated PDF timestamp alone does not establish which return supersedes another. The included fictional manifests give complete examples.
+
+   Each slip includes `year`, `slip_key`, `revision`, `document_status`, `type`, `issuer`, `currency` and `boxes`. Use `original` at revision 0, `amended` or `cancelled` at a positive revision. An issuer's amended slip contains its currently applicable boxes. An identical revision from different sources should use the same key and revision. Use decimal strings for numeric boxes, keep meaningful letter codes as printed, and omit blank boxes. Enter material tax fields only. A slip's SIN, full account number or access code is unnecessary in this workpaper.
+
+   For a cover page, position statement or other non-slip document, use `"action": "other"` and a meaningful `reason` naming its purpose, such as “Trade ledger used in investment reconciliation.” This disposition applies to the slips inventory only. A blurry, locked or unexamined source remains open. For a CSV or sheet containing slips, preserve a source row or cell reference with each confirmed entry using `source_detail`.
+4. Reconcile and read `record-issues.json`. Unreviewed locations, stale evidence, disagreements and unmatched confirmations require follow-up. `slips.json` contains only reviewed effective slips, including amount, currency, evidence IDs and locations. `slip-history.json` records revision chains, including cancellations. A conflicting chain remains out of the verified set pending resolution. Reindex, extract and reconcile after any input change. Review outstanding issues before transferring any partial totals.
+
+The official instructions distinguish original, additional, amended, cancelled and replacement T4 slips. Collect the complete boxes on the effective slip. [CRA's correction instructions](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/make-corrections-after-filing/amend.html)

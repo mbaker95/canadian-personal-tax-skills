@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Tax Resources"
+  short_description: "Canadian Tax Resources for a private taxpayer workspace"
+  default_prompt: "Use $canadian-tax-resources. Find the official resources for my years."

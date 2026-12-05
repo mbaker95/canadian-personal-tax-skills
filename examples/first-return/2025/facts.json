@@ -1,0 +1,20 @@
+{
+  "year": 2025,
+  "jurisdiction": "BC",
+  "residence_status": "full-year",
+  "standard_cpp": true,
+  "income_complete": true,
+  "deductions_complete": true,
+  "evidence_ids": [
+    "synthetic-intake"
+  ],
+  "profile": "bc-single-basic",
+  "basic_cwb_eligible": true,
+  "age_at_year_end": 35,
+  "marital_status": "single",
+  "dependants": 0,
+  "advanced_cwb": "0.00",
+  "other_taxable_income": "0.00",
+  "other_credits_and_contributions_checked": true,
+  "housing": "rent-free"
+}

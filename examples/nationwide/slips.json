@@ -1,0 +1,16 @@
+[
+  {
+    "year": 2025,
+    "type": "T5",
+    "id": "fictional-bank-interest",
+    "issuer": "Example Credit Union",
+    "status": "verified",
+    "currency": "CAD",
+    "boxes": {
+      "13": "500.00"
+    },
+    "evidence_ids": [
+      "fictional-T5-box13"
+    ]
+  }
+]

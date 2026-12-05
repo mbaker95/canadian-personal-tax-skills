@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canadian Tax Records"
+  short_description: "Canadian Tax Records for a private taxpayer workspace"
+  default_prompt: "Use $canadian-tax-records. Organize my slips and identify missing records."

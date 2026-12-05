@@ -1,0 +1,2 @@
+ref,time,asset,kind,units,amount,currency,fee,fee_currency,treatment,link
+registered-repurchase,2026-01-12T11:00:00-07:00,EXAMPLE-A,buy,3,24,CAD,0,CAD,capital,

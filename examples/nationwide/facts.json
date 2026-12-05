@@ -1,0 +1,19 @@
+{
+  "year": 2025,
+  "profile": "youth-bank-interest",
+  "jurisdiction": "NT",
+  "residence_status": "full-year",
+  "income_complete": true,
+  "deductions_complete": true,
+  "age_at_year_end": 15,
+  "marital_status": "single",
+  "dependants": 0,
+  "own_earned_savings": true,
+  "other_credits_and_contributions_checked": true,
+  "lives_with_parent_without_rent": true,
+  "northern_deduction_checked": true,
+  "quebec_interest_and_exemptions_checked": true,
+  "evidence_ids": [
+    "fictional-intake"
+  ]
+}
